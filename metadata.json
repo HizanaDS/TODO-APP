@@ -1,0 +1,6 @@
+{
+  "name": "Todo Widget",
+  "description": "A minimalistic desk-widget styled to-do list with customizable themes, voice-to-text input, swipe-to-delete, and smart AI priority reminders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
